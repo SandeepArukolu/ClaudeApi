@@ -1,0 +1,11 @@
+@ClaudeApi_HostAddress = http://localhost:5173
+
+GET {{ClaudeApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ClaudeApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
