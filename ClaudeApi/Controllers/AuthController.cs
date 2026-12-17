@@ -54,6 +54,8 @@ public class AuthController(
     [ProducesResponseType(StatusCodes.Status401Unauthorized)]
     public async Task<IActionResult> Login(LoginRequest request, CancellationToken ct)
     {
+
+        //john.smith Welcome@2026!
         var identifier = request.UserNameOrEmail.Trim();
         var emailKey = identifier.ToLowerInvariant();
 
